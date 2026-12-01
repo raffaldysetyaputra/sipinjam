@@ -1,4 +1,9 @@
 <x-guest-layout>
+    <div class="mb-4 text-center">
+        <h1 class="text-lg font-semibold text-gray-800">SIPINJAM - Masuk Akun</h1>
+        <p class="text-xs text-gray-500">Silakan masuk untuk melanjutkan peminjaman</p>
+    </div>
+
     <!-- Session Status -->
     <x-auth-session-status class="mb-4" :status="session('status')" />
 
@@ -40,7 +45,7 @@
             @endif
 
             <x-primary-button class="ms-3">
-                {{ __('Log in') }}
+                Masuk ke SIPINJAM
             </x-primary-button>
         </div>
     </form>
